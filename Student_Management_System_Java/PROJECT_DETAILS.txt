@@ -1,0 +1,7 @@
+Project Title: Student Management System
+Technology: Core Java (JDK 8+)
+Type: Console-based application
+Storage: CSV file (local)
+Main modules: Add, View, Search, Update, Delete student records
+
+Note: This project does not use MySQL, JDBC, Spring Boot, or a graphical user interface.
